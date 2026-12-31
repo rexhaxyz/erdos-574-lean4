@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it using these metadata."
+title: "Lean 4 Formalization: Disproof of Erdős Problem #574"
+authors:
+  - family-names: "Nofliza"
+    given-names: "Rafif Abiyu"
+date-released: 2026-12-31
+doi: 10.5281/zenodo.25568922
+url: "https://aixiv.online/abs/2612.13804"
+repository-code: "https://github.com/rexhaxyz/erdos-574-lean4"
+license: Apache-2.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25568922
+    description: "Zenodo software archive v1.0.0"
+  - type: other
+    value: "aiXiv:2612.13804"
+    description: "aiXiv formal research record"
+  - type: other
+    value: "PALOMAR-2026-12-25-000179"
+    description: "Palomar formal verification registry ID"
